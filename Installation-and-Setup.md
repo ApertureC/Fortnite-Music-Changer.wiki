@@ -5,7 +5,6 @@ Like 3 people I've asked have had issues setting it up.
 2. Extract the folder
 3. Run the exe
 4. It should prompt you to enter your monitors **X resolution**
-
 This can be found in
 If you're on windows 10 open settings, System, Display then look for resolution (or enter ms-settings:display into your browser)
 If not it'll be in control panel somewhere
