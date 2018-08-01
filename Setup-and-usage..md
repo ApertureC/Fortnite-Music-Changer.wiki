@@ -6,7 +6,7 @@ Like 3 people I've asked have had issues setting it up.
 3. Run the exe
 4. It'll prompt you to enter your monitors **X resolution** and then **Y resolution**
 5. Disable in game fortnite music & Don't close it.
-6.
+
 ### Finding your resolution
 If you're on windows 10 open settings, System, Display then look for resolution (or enter ms-settings:display into your browser)
 If not it'll be in control panel somewhere
