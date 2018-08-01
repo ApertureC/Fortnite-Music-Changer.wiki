@@ -7,7 +7,7 @@ Like 3 people I've asked have had issues setting it up.
 4. It should prompt you to enter your monitors **X resolution**
 
 This can be found in
-# [If you're on windows 10 click here to open the ](ms-settings:display)
+[If you're on windows 10 click here to open the ](ms-settings:display)
 If not it'll be in control panel somewhere
 
 For example, if your resolution is 1920x1080, enter 1920.
