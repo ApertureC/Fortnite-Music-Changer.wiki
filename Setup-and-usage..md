@@ -12,7 +12,7 @@ If not it'll be in control panel somewhere
 For example, if your resolution is 1920x1080, enter 1920 for X and then 1080 for Y.
 
 # Usage
-1. Click browse for any of the places you want to add music
+1. Click browse for any of the places you want to add music. Title menu is where you chose STW or BR, menu is the BR menu (STW may work) and victory is self explanatory.
 2. Select an MP3 or WAV
 3. It *should* play when you're in game at that point.
 
