@@ -8,9 +8,9 @@ Like 3 people I've asked have had issues setting it up.
 5. Disable in game fortnite music & Don't close it.
 
 ### Finding your resolution
-If you're on windows 10 open settings, System, Display then look for resolution (or enter ms-settings:display into your browser)
+Windows 10: Open Settings -> System -> Display then look for resolution
 
-If not it'll be in control panel somewhere
+Windows 7 or 8: Probably in control panel
 
 For example, if your resolution is 1920x1080, enter 1920 for X and then 1080 for Y.
 
