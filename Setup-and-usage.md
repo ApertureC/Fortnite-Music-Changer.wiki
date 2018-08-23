@@ -1,3 +1,4 @@
+## Notice: Victory only works in 16:9 & with a brightness >0.5
 # Setup (Should be the same for FNBRLeaks)
 # Windows 7 may not work!! (Testing)
 1. [Download the program by clicking here (Don't do this if you're using FNBRLeaks's version - they're the same)](https://github.com/ApertureC/Fortnite-Music-Changer/releases/latest)
