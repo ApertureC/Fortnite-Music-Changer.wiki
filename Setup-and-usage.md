@@ -2,6 +2,7 @@
 # Setup (Should be the same for FNBRLeaks)
 # Windows 7 may not work!! (Testing)
 1. [Download the program by clicking here (Don't do this if you're using FNBRLeaks's version - they're the same)](https://github.com/ApertureC/Fortnite-Music-Changer/releases/latest)
+2. Check you have .NET 4.7.2 (Latest windows 10 will have it installed already)
 2. Extract the folder
 3. Run the exe
 4. It'll prompt you to enter your monitors **X resolution** , **Y resolution** and **wait time** wait time is how long it takes til it takes a screenshot. I'd recommend 2 seconds, however if it doesn't work , increase it.
